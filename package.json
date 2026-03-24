@@ -1,0 +1,13 @@
+{
+  "name": "next-supabase-starter",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "web",
+    "app"
+  ],
+  "scripts": {
+    "web": "npm run dev --workspace=web",
+    "app": "npm run start --workspace=app"
+  }
+}
